@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/EffectsEditor.Core.csproj" />
+  </Folder>
+  <Folder Name="/Desktop/">
+    <Project Path="Desktop/EffectsEditor.Desktop.csproj" />
+  </Folder>
+</Solution>
