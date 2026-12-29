@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Core/TagPlay.Core.csproj" />
+  <Project Path="Desktop/TagPlay.Desktop.csproj" />
+</Solution>
